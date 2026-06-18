@@ -102,3 +102,32 @@ The goal of this project is to:
 - Real-world financial datasets
 - Cloud deployment
 - Loan approval recommendation engine
+  
+## Project Structure
+
+credit-scoring-project/
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── notebooks/
+│
+├── src/
+│   ├── preprocessing.py
+│   ├── feature_engineering.py
+│   ├── train_model.py
+│   ├── score_generator.py
+│
+├── api/
+│   └── main.py
+│
+├── dashboard/
+│   └── app.py
+│
+├── models/
+│   └── xgboost_credit_model.pkl
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
